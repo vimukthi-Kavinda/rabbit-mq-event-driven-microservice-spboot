@@ -55,6 +55,15 @@
 			<groupId>org.springframework.cloud</groupId>
 			<artifactId>spring-cloud-starter-openfeign</artifactId>
 		</dependency>
+<!-- 
+		this can be used instead of feign interceptor to set span and trace id headers foe zipkin
+<dependency>
+    <groupId>io.github.openfeign</groupId>
+    <artifactId>feign-micrometer</artifactId>
+    <version>13.1</version>
+</dependency> 
+		
+		<!-- https://mvnrepository.com/artifact/io.github.openfeign/feign-micrometer -->
 
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
